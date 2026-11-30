@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outerfields AI Water</title>
+<style>html,body{margin:0;background:transparent}</style>
+</head>
+<body>
+<div id="w" data-ai-water></div>
+<script>
+  var t = new URLSearchParams(location.search).get("theme");
+  if (t) document.getElementById("w").setAttribute("data-theme", t);
+</script>
+<script src="widget.js" async></script>
+</body>
+</html>

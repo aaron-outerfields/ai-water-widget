@@ -1,0 +1,17 @@
+{
+  "note": "Anthropic does not publish energy or water per token. These are public third-party figures used as an estimate. Change a number here and the next run recalculates every month.",
+  "factors": {
+    "wh_per_output_token": 0.0006,
+    "wh_per_input_token": 0.00025,
+    "wh_per_cached_input_token": 0.000025,
+    "onsite_liters_per_kwh": 1.1,
+    "offsite_liters_per_kwh": 3.14
+  },
+  "sources": {
+    "wh_per_output_token": "Epoch AI (2025), 'How much energy does ChatGPT use?': about 0.3 Wh for a typical reply of about 500 output tokens.",
+    "wh_per_input_token": "Epoch AI (2025): long inputs add energy roughly in proportion to input length; about 2.5 Wh for a 10,000-token input.",
+    "wh_per_cached_input_token": "Assumption: a cache read takes about one tenth of the compute of fresh input, matching Anthropic's cache-read price of 10% of the input price.",
+    "onsite_liters_per_kwh": "Google (2025), Gemini environmental footprint paper: 0.26 mL of water per 0.24 Wh median prompt, about 1.1 L/kWh for data-center cooling.",
+    "offsite_liters_per_kwh": "Li et al. (2023), 'Making AI Less Thirsty': US average water consumed generating electricity, 3.14 L/kWh."
+  }
+}
