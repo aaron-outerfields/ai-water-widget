@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T23:42:42+00:00",
+  "updated_at": "2026-11-30T23:44:16+00:00",
   "scope": "Claude Code on the Outerfields studio Mac",
   "months": [
     {
@@ -53,13 +53,13 @@
     },
     {
       "month": "2026-11",
-      "requests": 3361,
-      "tokens": 878666220,
-      "kwh": 32.79,
-      "liters": 139.0
+      "requests": 3370,
+      "tokens": 880338565,
+      "kwh": 32.83,
+      "liters": 139.2
     }
   ],
-  "total_liters": 544.2,
-  "total_kwh": 128.35,
+  "total_liters": 544.4,
+  "total_kwh": 128.39,
   "liters_per_kwh": 4.24
 }
