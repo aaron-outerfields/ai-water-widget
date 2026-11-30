@@ -102,8 +102,8 @@
       "<span>Electricity <b>" + fmt(data.total_kwh) + " kWh</b></span>" +
       "<span>Requests this month <b>" + fmt(cur.requests) + "</b></span></div>" +
       "<details><summary>How we calculate this</summary>" +
-      "<p>We count every request our studio sends to Claude, token by token, straight from our usage logs. Each token is converted to electricity using public research from Epoch AI. Electricity is converted to water using Google's published data center cooling figure plus the US average water used to generate power, about " + fmt(data.liters_per_kwh, 1) + " liters per kWh in total.</p>" +
-      "<p>Anthropic does not publish water figures per request, so this is a careful estimate. Scope covers " + data.scope + ".</p></details>" +
+      "<p>We count every Claude Code request our team makes, token by token, straight from each computer's usage logs.Each token is converted to electricity using public research from Epoch AI. Electricity is converted to water using Google's published data center cooling figure plus the US average water used to generate power, about " + fmt(data.liters_per_kwh, 1) + " liters per kWh in total.</p>" +
+      "<p>Anthropic does not publish water figures per request, so this is a careful estimate. Scope covers " + data.scope + ". Chat conversations in the Claude app are not counted yet, because Anthropic does not offer usage data for them on our plan.</p></details>" +
       '<div class="foot">Updated ' + ago(data.updated_at) + " from live usage data.</div></div>";
 
     countUp(root.querySelector(".n"), cur.liters, cur.liters < 100 ? 1 : 0);

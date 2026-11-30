@@ -22,17 +22,31 @@ Iframe embed, if the site blocks third-party scripts:
 
 ## How it updates
 
-`update.sh` runs every 3 hours on the studio Mac (launchd agent `co.outerfields.ai-water`).
-It runs `collect.py`, which reads Claude Code's local session logs (token counts and
-timestamps only) and writes monthly totals to `data/usage.json`, then pushes when a figure changed.
+Each teammate's Mac runs `update.sh` every 3 hours (launchd agent `co.outerfields.ai-water`).
+`collect.py` reads that Mac's Claude Code logs (token counts and timestamps only) and writes
+monthly totals to `data/machines/<random-id>.json`. Each Mac pushes only its own file, so they
+never conflict. On every push, the GitHub Action runs `build.py`, which merges all machine files
+with `factors.json` into `data/usage.json`, and deploys the site. It also redeploys every 6 hours.
+
+## Add a teammate
+
+1. Add them as a collaborator on this repo with write access.
+2. On their Mac, with the GitHub CLI logged in (`gh auth login`):
+
+```bash
+gh repo clone aaron-outerfields/ai-water-widget ~/ai-water-widget && ~/ai-water-widget/install.sh
+```
+
+Their usage shows up on the widget after the first push. Only Claude Code is counted.
+The claude.ai Team plan has no usage API, so chat use cannot be included.
 
 ## Methodology
 
 Tokens become electricity, electricity becomes water. Factors and their sources live in
-`factors.json`. Edit a number there and the next run recalculates every month.
+`factors.json`. Edit a number there and the next deploy recalculates every month.
 
-## Adding team usage later
+## Local preview
 
-`collect.py` reads every folder in `AI_WATER_LOG_ROOTS` (colon-separated). Team Claude
-usage from the Anthropic Usage and Cost Analytics API can be added as another source
-once an admin or analytics key exists.
+```bash
+python3 collect.py && python3 build.py && python3 -m http.server 8767
+```

@@ -1,0 +1,61 @@
+{
+  "machine": "m-387c2bc9",
+  "months": {
+    "2026-04": {
+      "cache_creation_input_tokens": 78377,
+      "cache_read_input_tokens": 864653,
+      "input_tokens": 1837,
+      "output_tokens": 14068,
+      "requests": 24
+    },
+    "2026-05": {
+      "cache_creation_input_tokens": 427575,
+      "cache_read_input_tokens": 6205119,
+      "input_tokens": 267,
+      "output_tokens": 108328,
+      "requests": 119
+    },
+    "2026-06": {
+      "cache_creation_input_tokens": 6371809,
+      "cache_read_input_tokens": 56346643,
+      "input_tokens": 42018,
+      "output_tokens": 481444,
+      "requests": 968
+    },
+    "2026-07": {
+      "cache_creation_input_tokens": 13681056,
+      "cache_read_input_tokens": 92745763,
+      "input_tokens": 89852,
+      "output_tokens": 854848,
+      "requests": 1402
+    },
+    "2026-08": {
+      "cache_creation_input_tokens": 36005334,
+      "cache_read_input_tokens": 728819067,
+      "input_tokens": 36877,
+      "output_tokens": 3526514,
+      "requests": 2534
+    },
+    "2026-09": {
+      "cache_creation_input_tokens": 28837077,
+      "cache_read_input_tokens": 715367920,
+      "input_tokens": 4186,
+      "output_tokens": 2396022,
+      "requests": 2068
+    },
+    "2026-10": {
+      "cache_creation_input_tokens": 42668406,
+      "cache_read_input_tokens": 694573187,
+      "input_tokens": 5970,
+      "output_tokens": 2828705,
+      "requests": 2846
+    },
+    "2026-11": {
+      "cache_creation_input_tokens": 38258540,
+      "cache_read_input_tokens": 841180706,
+      "input_tokens": 7390,
+      "output_tokens": 3890173,
+      "requests": 3387
+    }
+  }
+}
