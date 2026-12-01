@@ -51,11 +51,18 @@
       "requests": 2846
     },
     "2026-11": {
-      "cache_creation_input_tokens": 38264995,
-      "cache_read_input_tokens": 842664726,
-      "input_tokens": 7404,
-      "output_tokens": 3892976,
-      "requests": 3394
+      "cache_creation_input_tokens": 38265478,
+      "cache_read_input_tokens": 842879594,
+      "input_tokens": 7406,
+      "output_tokens": 3893523,
+      "requests": 3395
+    },
+    "2026-12": {
+      "cache_creation_input_tokens": 1863147,
+      "cache_read_input_tokens": 28776772,
+      "input_tokens": 322,
+      "output_tokens": 539875,
+      "requests": 155
     }
   }
 }
