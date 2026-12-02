@@ -30,11 +30,11 @@
       "requests": 1402
     },
     "2026-08": {
-      "cache_creation_input_tokens": 36005334,
-      "cache_read_input_tokens": 728819067,
-      "input_tokens": 36877,
-      "output_tokens": 3526514,
-      "requests": 2534
+      "cache_creation_input_tokens": 35411869,
+      "cache_read_input_tokens": 725218084,
+      "input_tokens": 36803,
+      "output_tokens": 3447559,
+      "requests": 2497
     },
     "2026-09": {
       "cache_creation_input_tokens": 28837077,
@@ -51,18 +51,18 @@
       "requests": 2846
     },
     "2026-11": {
-      "cache_creation_input_tokens": 38265478,
-      "cache_read_input_tokens": 842879594,
-      "input_tokens": 7406,
-      "output_tokens": 3893523,
-      "requests": 3395
+      "cache_creation_input_tokens": 38092266,
+      "cache_read_input_tokens": 841617921,
+      "input_tokens": 7376,
+      "output_tokens": 3882871,
+      "requests": 3383
     },
     "2026-12": {
-      "cache_creation_input_tokens": 2003183,
-      "cache_read_input_tokens": 30046962,
-      "input_tokens": 346,
-      "output_tokens": 581763,
-      "requests": 165
+      "cache_creation_input_tokens": 7779152,
+      "cache_read_input_tokens": 172804221,
+      "input_tokens": 1728,
+      "output_tokens": 2183958,
+      "requests": 817
     }
   }
 }
