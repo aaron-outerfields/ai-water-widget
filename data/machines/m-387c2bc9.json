@@ -58,11 +58,11 @@
       "requests": 3383
     },
     "2026-12": {
-      "cache_creation_input_tokens": 33122941,
-      "cache_read_input_tokens": 819601039,
-      "input_tokens": 85712,
-      "output_tokens": 5268437,
-      "requests": 3762
+      "cache_creation_input_tokens": 35606437,
+      "cache_read_input_tokens": 874658357,
+      "input_tokens": 86282,
+      "output_tokens": 5518609,
+      "requests": 4023
     }
   }
 }
