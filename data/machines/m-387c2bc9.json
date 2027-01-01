@@ -63,6 +63,13 @@
       "input_tokens": 222735,
       "output_tokens": 11921251,
       "requests": 10480
+    },
+    "2027-01": {
+      "cache_creation_input_tokens": 919373,
+      "cache_read_input_tokens": 16484670,
+      "input_tokens": 152,
+      "output_tokens": 99904,
+      "requests": 75
     }
   }
 }
